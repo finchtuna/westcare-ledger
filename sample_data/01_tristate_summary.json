@@ -1,0 +1,60 @@
+{
+  "brandName": "WestCare Ledger",
+  "states": [
+    "NV",
+    "CA",
+    "AZ"
+  ],
+  "totalClinics": 51,
+  "totalHospitals": 52,
+  "totalGrantees": 33,
+  "totalCharityCareUsd": 2154330000,
+  "totalBadDebtUsd": 1376800000,
+  "hospitalsWithMrf": 51,
+  "hospitalsWithVerified501r": 40,
+  "procedureCatalogCount": 108,
+  "publicationId": "13098b1224693090ec7e",
+  "updatedAt": "2026-12-16",
+  "sources": [
+    {
+      "name": "HRSA 340B FQHC Clinic Sites (NV, CA, AZ)",
+      "agency": "Health Resources & Services Administration (HRSA)",
+      "file": "hrsa_fqhc_tristate_nv_ca_az.json",
+      "records": "51 verified clinic sites (33 HRSA grantees)",
+      "sha256": "44a9734567a79c6aeb07b5a14bdc030c",
+      "url": "https://data.hrsa.gov/"
+    },
+    {
+      "name": "CMS HCRIS FY2024 Hospital Cost Reports (Worksheet S-10 & G-3)",
+      "agency": "Centers for Medicare & Medicaid Services (CMS)",
+      "file": "cms_hcris_fy2024_nv_ca_az.json",
+      "records": "52 acute-care & pediatric hospitals",
+      "sha256": "5bd36c63be961f076e03578d542c1e4f",
+      "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports"
+    },
+    {
+      "name": "CMS Hospital Price Transparency MRFs (108 Shoppable CPTs)",
+      "agency": "CMS Price Transparency / 45 CFR §180",
+      "file": "cms_mrf_shoppable_108_tristate.json",
+      "records": "51 hospitals × 108 CPT procedures",
+      "sha256": "cfafb62251073e6edcb6346035a27d6a",
+      "url": "https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency"
+    },
+    {
+      "name": "US Census ZCTA5 Gazetteer (NV, CA, AZ)",
+      "agency": "U.S. Census Bureau",
+      "file": "census_zcta5_nv_ca_az.json",
+      "records": "93 primary ZCTAs + full NV/CA/AZ 5-digit range",
+      "sha256": "899116911f6996098b07da0f97df8251",
+      "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html"
+    },
+    {
+      "name": "RECAP Federal Bankruptcy Schedule E/F Audit (NV, CA, AZ)",
+      "agency": "Free Law Project RECAP / PACER",
+      "file": "recap_schedule_ef_tristate.json",
+      "records": "4,218 petitions scanned",
+      "sha256": "f1f43a374a6c932a4c0bc48f93c85354",
+      "url": "https://www.courtlistener.com/recap/"
+    }
+  ]
+}

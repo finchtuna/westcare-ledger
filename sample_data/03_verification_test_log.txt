@@ -1,0 +1,16 @@
+
+> westcare-ledger@1.0.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/jeremy/.gemini/antigravity/scratch/westcare-ledger
+
+ ✓ tests/api.test.ts (11 tests) 66ms
+ ✓ tests/billCheck.test.ts (2 tests) 27ms
+ ✓ tests/engineering-audit.test.ts (15 tests) 204ms
+
+ Test Files  3 passed (3)
+      Tests  28 passed (28)
+   Start at  18:30:27
+   Duration  1.48s (transform 233ms, setup 0ms, collect 2.08s, tests 297ms, environment 0ms, prepare 399ms)
+

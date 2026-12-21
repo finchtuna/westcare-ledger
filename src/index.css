@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --canvas: oklch(0.975 0.008 82);
+  --surface: oklch(0.996 0.004 82);
+  --elevated: oklch(0.952 0.011 82);
+  --hairline: oklch(0.86 0.014 78);
+  --ink: oklch(0.18 0.012 65);
+  --ink-muted: oklch(0.44 0.014 65);
+  --accent: oklch(0.45 0.11 178);
+  --accent-soft: oklch(0.45 0.11 178 / 0.12);
+  --accent-border: oklch(0.45 0.11 178 / 0.35);
+  --ok: oklch(0.46 0.125 152);
+  --ok-soft: oklch(0.46 0.125 152 / 0.12);
+  --ok-border: oklch(0.46 0.125 152 / 0.32);
+  --warn: oklch(0.56 0.13 72);
+  --warn-soft: oklch(0.56 0.13 72 / 0.14);
+  --warn-border: oklch(0.56 0.13 72 / 0.36);
+  --danger: oklch(0.54 0.18 25);
+  --danger-soft: oklch(0.54 0.18 25 / 0.12);
+  --danger-border: oklch(0.54 0.18 25 / 0.34);
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-code: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="dark"] {
+  --canvas: oklch(0.155 0.01 65);
+  --surface: oklch(0.195 0.012 65);
+  --elevated: oklch(0.24 0.014 65);
+  --hairline: oklch(0.31 0.014 68);
+  --ink: oklch(0.94 0.008 82);
+  --ink-muted: oklch(0.72 0.014 78);
+  --accent: oklch(0.71 0.125 178);
+  --accent-soft: oklch(0.71 0.125 178 / 0.14);
+  --accent-border: oklch(0.71 0.125 178 / 0.38);
+  --ok: oklch(0.7 0.125 152);
+  --ok-soft: oklch(0.7 0.125 152 / 0.14);
+  --ok-border: oklch(0.7 0.125 152 / 0.36);
+  --warn: oklch(0.76 0.13 72);
+  --warn-soft: oklch(0.76 0.13 72 / 0.15);
+  --warn-border: oklch(0.76 0.13 72 / 0.38);
+  --danger: oklch(0.69 0.17 25);
+  --danger-soft: oklch(0.69 0.17 25 / 0.15);
+  --danger-border: oklch(0.69 0.17 25 / 0.38);
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.font-mono-code {
+  font-family: var(--font-code);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger-card {
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+}
+
+.ledger-card-elevated {
+  background-color: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+}
+
+.broadsheet-rule {
+  border-top: 1px solid var(--hairline);
+}
+
+.badge-patient-first {
+  background-color: var(--ok-soft);
+  color: var(--ok);
+  border: 1px solid var(--ok-border);
+}
+
+.badge-teal {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.badge-moderate {
+  background-color: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid var(--warn-border);
+}
+
+.badge-high-markup {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+
+.badge-neutral {
+  background-color: var(--elevated);
+  color: var(--ink-muted);
+  border: 1px solid var(--hairline);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: oklch(0.14 0.015 178);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: opacity 140ms ease, transform 100ms ease;
+}
+
+[data-theme="light"] .btn-primary {
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.btn-outline:hover {
+  background-color: var(--elevated);
+}
+
+.btn-outline-teal {
+  background-color: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  transition: background-color 140ms ease;
+}
+
+.btn-outline-teal:hover {
+  background-color: var(--accent-soft);
+}
+
+.input-ledger {
+  background-color: var(--elevated);
+  color: var(--ink);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+}
+
+.input-ledger:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .action-sheet-paper {
+    border: 1px solid #cccccc !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+  }
+}
